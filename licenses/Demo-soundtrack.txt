@@ -1,0 +1,16 @@
+MotionLab 1.6.5  ·  示例配乐说明
+
+《富士山暮色》使用原创的 12 秒电影氛围纯音乐，无旁白。配器包括钢琴、低音提琴采样和合成弦乐铺底。示例播放无需网络或语音合成服务。
+
+乐器采样与署名
+Salamander Grand Piano by Alexander Holm, CC BY 3.0
+https://tonejs.github.io/audio/salamander/
+https://github.com/sfzinstruments/SalamanderGrandPiano
+
+Tone.js Instruments, N. P. Brosowsky, CC BY 3.0
+Contrabass samples from Tone.js Instruments.
+https://nbrosowsky.github.io/tonejs-instruments/
+https://nbrosowsky.github.io/tonejs-instruments/sample-source-info.txt
+
+Samples were trimmed, tuned, filtered and arranged into an original instrumental. No endorsement is implied.
+https://creativecommons.org/licenses/by/3.0/
