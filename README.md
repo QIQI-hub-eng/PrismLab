@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/d4c626ce-bafb-43fc-82f6-95b39edf9ff1
+
 # PrismLab · 棱镜
 
 [打开网页版](https://qiqi-hub-eng.github.io/PrismLab/) · [下载 Windows 完整版](https://github.com/QIQI-hub-eng/PrismLab/releases/latest/download/PrismLab.exe) · [版本记录](https://github.com/QIQI-hub-eng/PrismLab/releases)
