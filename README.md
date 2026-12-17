@@ -2,6 +2,8 @@
 
 [打开网页版](https://qiqi-hub-eng.github.io/PrismLab/) · [下载 Windows 完整版](https://github.com/QIQI-hub-eng/PrismLab/releases/latest/download/PrismLab.exe) · [版本记录](https://github.com/QIQI-hub-eng/PrismLab/releases)
 
+[下载宣传片《PrismLab · 一张图的旅程》](https://github.com/QIQI-hub-eng/PrismLab/releases/download/v1.0.0/PrismLab-Journey-Promo.mp4)（1 分 31 秒 · 1440p · MP4）
+
 ![PrismLab 棱镜视觉创作工作台](./share.jpg)
 
 PrismLab 把五个视觉创作工具放在同一个工作台里。可以直接打开任意工具试用示例，也可以导入本地图片或视频。
